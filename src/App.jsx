@@ -632,10 +632,10 @@ export default function App() {
     return (
       <div className="space-y-6 animate-in fade-in slide-in-from-bottom-4 duration-700">
         <div className="grid grid-cols-2 gap-4">
-          <div className="glass p-6 rounded-[2rem] bg-gradient-to-br from-[#800000] to-[#600000] text-white shadow-xl shadow-[#800000]/20">
-            <PieChart className="mb-4 opacity-50" size={24} />
-            <h4 className="text-3xl font-black">{Math.round((completed / total) * 100 || 0)}%</h4>
-            <p className="text-xs font-bold uppercase tracking-wider opacity-80">Efficiency Score</p>
+          <div className="glass p-6 rounded-[2rem] border-[#800000]/20">
+            <PieChart className="mb-4 text-[#800000]" size={24} />
+            <h4 className="text-3xl font-black text-[#800000]">{Math.round((completed / total) * 100 || 0)}%</h4>
+            <p className="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">Efficiency Score</p>
           </div>
           <div className="glass p-6 rounded-[2rem] border-amber-200 dark:border-amber-900/30">
             <Clock className="mb-4 text-amber-500" size={24} />
@@ -743,8 +743,8 @@ export default function App() {
                 </p>
               </div>
               <div className="text-right">
-                <div className="text-4xl font-black text-[#800000] tracking-tighter">{progress}%</div>
-                <div className="text-[10px] font-black text-rose-500 uppercase tracking-widest mt-1">Achieved</div>
+                <div className="text-4xl font-black text-[#800000] drop-shadow-sm tracking-tighter">{progress}%</div>
+                <div className="text-[10px] font-black text-[#800000]/70 uppercase tracking-widest mt-1">Efficiency</div>
               </div>
             </div>
             <ProgressBar progress={progress} />
